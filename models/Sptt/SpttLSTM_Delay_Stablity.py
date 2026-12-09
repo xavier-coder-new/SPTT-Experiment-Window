@@ -117,8 +117,9 @@ class CustomLSTM(nn.Module):
                     is_last_chunk = False
                 
                 if chunk_start > 0:
-                    hx.detach()_
-                    cx.detach()_
+                    hx = hx.detach()
+                    cx = cx.detach()
+                    
                 
                 time_step = 0
                 for j in range(chunk_start, chunk_end):
